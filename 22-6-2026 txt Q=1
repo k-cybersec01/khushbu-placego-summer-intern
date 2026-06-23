@@ -1,0 +1,7 @@
+# Write a program to create a new string made of an input string’s first, middle, and last characters.
+str1 = "James"
+first_char = str1[0] = str1[0]
+middle_index = len(str1) // 2
+middle_char  = str1[middle_index]
+last_char = str1[len(str1) - 1]
+print("str1 ",first_char+middle_char + last_char )

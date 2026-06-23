@@ -1,1 +1,0 @@
-# khushbu-placego-summer-intern
